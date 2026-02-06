@@ -1,0 +1,26 @@
+# Файлы окружения
+.env
+.env.*
+!.env.example
+
+# Файлы базы данных (чтобы не заливать тестовые данные)
+*.db
+*.db-journal
+
+# Питон
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
